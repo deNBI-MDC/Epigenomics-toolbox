@@ -53,6 +53,12 @@ Please cite the publications listed above when you use a tool.
 
 The Epigenomics Toolbox is designed for researchers in the fields of molecular biology, bioinformatics, and computational biology who analyze chromatin and transcription factor data, such as histone modifications, transcription factor binding and open chromatin.
 
+## de.NBI service
+
+<a href="https://www.denbi.de/"><img src="img/denbi-logo-color.svg" alt="de.NBI logo" width="220"></a>
+
+The Epigenomics Toolbox is a de.NBI service. Please help us improve by taking our short [user survey](https://www.surveymonkey.de/r/denbi-service?sc=rbc&tool=epigenomics-toolbox).
+
 ## Maintainers and contact
 
 Maintained by the Ohler lab, Berlin Institute for Medical Systems Biology (BIMSB), Max Delbrück Center for Molecular Medicine in the Helmholtz Association: <https://ohlerlab.mdc-berlin.de>
