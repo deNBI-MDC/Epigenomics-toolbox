@@ -63,7 +63,7 @@ This repository is an overview page: it contains descriptions and links only. Ea
 | Tool | License |
 |---|---|
 | [JAMM](https://github.com/ohlerlab/JAMM) | GPL-3.0 |
-| [methylKit](https://github.com/al2na/methylKit) | See the repository |
+| [methylKit](https://github.com/al2na/methylKit) | Artistic-2.0 |
 | [flexynesis](https://github.com/BIMSBbioinfo/flexynesis) | PolyForm Noncommercial 1.0.0 (please contact the authors for commercial use) |
 
 Please cite the publications listed above when you use a tool.
